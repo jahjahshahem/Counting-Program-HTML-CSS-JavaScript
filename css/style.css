@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    transition-duration: 300ms;
+}
+
+html {
+    color: white;
+    font-family: 'Lato', sans-serif;
+}
+
+body{
+    background-color: #4c6c87;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 18px;
+}
+
+h1{
+    font-family: 'BBH Bartle', Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    color: white;
+}
+
+header {
+    background-color: inherit;
+    padding: 20px;
+    text-align: center;
+    box-shadow: inset 0 -3px 5px rgba(0, 0, 0, 0.3);
+}
+
+header, body {
+    width: 1200px;
+    max-width: 100%;
+    margin: 0 auto;
+
+}
+
+#countLabel {
+    font-size: 8em;
+    color: #dfded8;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#buttonContainer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.buttons{
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #5bd1b0;
+    color: white;
+    transition: background-color 0.4s;
+    font-family: 'BBH Bartle', cursive;
+}
+
+.buttons:hover {
+    background-color: #4b8789;
+}
+
+footer {
+    bottom: 0px;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    position: fixed;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    font-size: 14px;
+    color: rgb(200, 200, 200);
+}
